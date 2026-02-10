@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="score-panel" class="panel">
+            <div>Счёт: <span id="score">0</span></div>
+            <div>Рекорд: <span id="highscore">0</span></div>
+            <div>Время: <span id="time">0</span></div>
+        </div>
+        <div id="game-field-container">
+            <canvas class="game-field" width="400" height="400"></canvas>
+        </div>
+        <div class="game-over" id="game-over">
+            <h2>Игра окончена!</h2>
+            <p>Ваш счёт: <span id="final-score">0</span></p>
+            <p>Ваше время: <span id="final-time">0</span></p>
+            <button onclick="startGame()">Играть снова</button>
+        </div>
+        <div id="bottom-panel" class="panel">
+            <div onclick="pauseSwitch(this)">
+                <svg style="color: #8edff2;" width="24" height="24">
+                    <use href="icon/stash_play-solid.svg#play"></use>
+                </svg>
+            </div>
+            <div>
+                <label for="auto-mode">Авто-режим</label>
+                <input type="checkbox" id="auto-mode">
+            </div>
+        </div>
+    </div>
+    <script src="js/script_v2.js"></script>
+</body>
+</html>

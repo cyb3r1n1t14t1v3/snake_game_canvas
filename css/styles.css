@@ -1,0 +1,122 @@
+/* rubik-scribble-regular - cyrillic */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik Scribble';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/rubik-scribble-v1-cyrillic-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+
+  /* rubik-bubbles-regular - cyrillic */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik Bubbles';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/rubik-bubbles-v3-cyrillic-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+
+  /* rubik-puddles-regular - cyrillic */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik Puddles';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/rubik-puddles-v2-cyrillic-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  }
+
+* {
+    font-family: Rubik Bubbles, sans-serif;
+    font-size: 14px;
+}
+
+h2 {
+    font-size: 16px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #8edff2;
+    color: white;
+}
+
+#game-container {
+    position: relative;
+}
+
+#game-field-container {
+    border: 2px solid #ab8394;
+    background-color: #3f2f37;
+    padding: 38px 0 42px;
+}
+
+.panel {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    padding: 10px;
+    background-color: #3f2f37;
+    border-radius: 14px;
+    border: 2px solid #ab8394;
+    left: -10px;
+}
+
+#score-panel {
+    top: 0;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;  
+}
+
+#bottom-panel {
+    justify-content: space-evenly;
+    bottom: 0;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;   
+}
+
+#bottom-panel div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#auto-mode {
+    margin-left: 0 8px;
+    outline: none;
+}
+    
+.game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #5f4952;
+    box-shadow: -3px 3px 0 #ab8394;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    display: none;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #fd96d3;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #cb77a8;
+}
+
+.container {
+    display: flex;
+    column-gap: 80px;
+}
